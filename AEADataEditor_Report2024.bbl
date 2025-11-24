@@ -1,0 +1,145 @@
+
+
+% Bibstyle aea-mod.bst version 2018.10.02
+
+\begin{thebibliography}{xx}
+
+\harvarditem[{AEA Data Editor}]{{AEA Data
+  Editor}}{2021}{aea_data_editor_use_2021}
+{\bf {AEA Data Editor}.} 2021. ``Use of {Docker} for {Reproducibility} in
+  {Economics}.'' \url{https://aeadataeditor.github.io/posts/2021-11-16-docker}
+  (accessed 2022-01-03).
+
+\harvarditem[{AEA RCT Registry}]{{AEA RCT Registry}}{2024}{DVN/2RZF2X_2024}
+{\bf {AEA RCT Registry}.} 2024. ``{Registrations in the AEA RCT Registry
+  (2013-05-15 through 2024-02-01)}.'' Harvard Dataverse [data],
+  \url{https://doi.org/10.7910/DVN/2RZF2X}.
+
+\harvarditem[Ahrsj{\"o}, Niknami \harvardand\ Palme]{Ulrika Ahrsj{\"o}, Susan
+  Niknami \harvardand\ M{\aa}rten Palme}{2024}{ahrsjoCodeIdentityCourt2024}
+{\bf Ahrsj{\"o}, Ulrika, Susan Niknami, and M{\aa}rten Palme.} 2024. ``Code for
+  {{Identity}} in {{Court Decision-Making}}.'' {ICPSR - Interuniversity
+  Consortium for Political and Social Research},
+  \url{https://doi.org/10.3886/E193364V1}.
+
+\harvarditem[{American Economic Association}]{{American Economic
+  Association}}{2020}{10.1257/pandp.110.dcap}
+{\bf {American Economic Association}.} 2020. ``Data and code availability
+  policy.'' {\em AEA Papers and Proceedings}, 110:~776--78.
+  \url{https://doi.org/10.1257/pandp.110.776}.
+
+\harvarditem[Brinckman et~al.]{Adam Brinckman, Kyle Chard, Niall Gaffney,
+  Mihael Hategan, Matthew~B. Jones, Kacper Kowalik, Sivakumar Kulasekaran,
+  Bertram Lud\"ascher, Bryce~D. Mecum, Jarek Nabrzyski, Victoria Stodden,
+  Ian~J. Taylor, Matthew~J. Turk \harvardand\ Kandace
+  Turner}{2018}{BrinckmanFutureGener.Comput.Syst.2018}
+{\bf Brinckman, Adam, Kyle Chard, Niall Gaffney, Mihael Hategan, Matthew~B.
+  Jones, Kacper Kowalik, Sivakumar Kulasekaran, Bertram Lud\"ascher, Bryce~D.
+  Mecum, Jarek Nabrzyski, Victoria Stodden, Ian~J. Taylor, Matthew~J. Turk, and
+  Kandace Turner.} 2018. ``Computing Environments for Reproducibility:
+  {{Capturing}} the ``{{Whole Tale}}''.'' {\em Future Generation Computer
+  Systems}. \url{https://doi.org/10.1016/j.future.2017.12.029}.
+
+\harvarditem[Clyburne-Sherin, Fei \harvardand\ Green]{April Clyburne-Sherin, Xu
+  Fei \harvardand\ Seth~Ariel Green}{2019}{clyburne-sherin_computational_2019}
+{\bf Clyburne-Sherin, April, Xu Fei, and Seth~Ariel Green.} 2019.
+  ``Computational {Reproducibility} via {Containers} in {Psychology}.'' {\em
+  Meta-Psychology}, 3. \url{https://doi.org/10.15626/MP.2018.892}.
+
+\harvarditem[{Creative Commons}]{{Creative Commons}}{2017}{CreativeCommons2017}
+{\bf {Creative Commons}.} 2017. ``About {{The Licenses}}.''
+  \url{https://web.archive.org/web/20181208161819/https://creativecommons.org/licenses/}
+  (accessed 2018-12-08).
+
+\harvarditem[Deryugina, Shurchkov \harvardand\ Stearns]{Tatyana Deryugina, Olga
+  Shurchkov \harvardand\ Jenna Stearns}{2021{\em a}}{deryugina_covid-19_2021}
+{\bf Deryugina, Tatyana, Olga Shurchkov, and Jenna Stearns.} 2021{\em a}.
+  ``{COVID}-19 {Disruptions} {Disproportionately} {Affect} {Female}
+  {Academics}.'' {\em AEA Papers and Proceedings}, 111:~164--168.
+  \url{https://doi.org/10.1257/pandp.20211017}.
+
+\harvarditem[Deryugina, Shurchkov \harvardand\ Stearns]{Tatyana Deryugina, Olga
+  Shurchkov \harvardand\ Jenna Stearns}{2021{\em b}}{deryugina2021data}
+{\bf Deryugina, Tatyana, Olga Shurchkov, and Jenna Stearns.} 2021{\em b}.
+  ``Data for: {COVID}-19 Disruptions Disproportionately Affect Female
+  Academics.'' American Economic Association [publisher] Inter-university
+  Consortium for Political and Social Research [distributor],
+  \url{https://doi.org/10.3886/E139263V1}.
+
+\harvarditem[Duflo \harvardand\ Hoynes]{Esther Duflo \harvardand\ Hilary
+  Hoynes}{2018}{10.1257/pandp.108.745}
+{\bf Duflo, Esther, and Hilary Hoynes.} 2018. ``Report of the {Search}
+  {Committee} to {Appoint} a {Data} {Editor} for the {AEA}.'' {\em AEA Papers
+  and Proceedings}, 108:~745. \url{https://doi.org/10.1257/pandp.108.745}.
+
+\harvarditem[{FORCE11}]{{FORCE11}}{2016}{FORCE11FAIRDATAPRINCIPLES}
+{\bf {FORCE11}.} 2016. ``THE {FAIR} DATA PRINCIPLES.''
+  \url{https://www.force11.org/group/fairgroup/fairprinciples} (accessed
+  2017-05-26).
+
+\harvarditem[Goncalves \harvardand\ Mello]{Felipe Goncalves \harvardand\ Steven
+  Mello}{2021{\em a}}{goncalves_few_2021}
+{\bf Goncalves, Felipe, and Steven Mello.} 2021{\em a}. ``A {Few} {Bad}
+  {Apples}? {Racial} {Bias} in {Policing}.'' {\em American Economic Review},
+  111(5):~1406--1441. \url{https://doi.org/10.1257/aer.20181607}.
+
+\harvarditem[Goncalves \harvardand\ Mello]{Felipe Goncalves \harvardand\ Steven
+  Mello}{2021{\em b}}{goncalves2021data}
+{\bf Goncalves, Felipe, and Steven Mello.} 2021{\em b}. ``Supplementary Data
+  for: {A} Few Bad Apples? {Racial} Bias in Policing.'' American Economic
+  Association [publisher] Inter-university Consortium for Political and Social
+  Research [distributor], \url{https://doi.org/10.3886/E123921V1}.
+
+\harvarditem[Jones]{Maria Jones}{2024}{hdsr-jones}
+{\bf Jones, Maria.} 2024. ``Introducing {Reproducible} {Research} {Standards}
+  at the {World} {Bank}.'' {\em Harvard Data Science Review}, 6(4).
+  \url{https://doi.org/10.1162/99608f92.21328ce3}.
+
+\harvarditem[Kline, Rose \harvardand\ Walters]{Patrick Kline, Evan~K. Rose
+  \harvardand\ Christopher~R. Walters}{2024}{10.1257/aer.20230700}
+{\bf Kline, Patrick, Evan~K. Rose, and Christopher~R. Walters.} 2024. ``A
+  Discrimination Report Card.'' {\em American Economic Review},
+  114(8):~2472–2525. \url{https://doi.org/10.1257/aer.20230700}.
+
+\harvarditem[Koren et~al.]{Miklós Koren, Marie Connolly, Joan Lull
+  \harvardand\ Lars Vilhuber}{2022}{datacodestandardv1}
+{\bf Koren, Miklós, Marie Connolly, Joan Lull, and Lars Vilhuber.} 2022.
+  ``Data and Code Availability Standard.'' Zenodo v1,
+  \url{https://doi.org/10.5281/zenodo.7436134}.
+
+\harvarditem[Vilhuber]{Lars Vilhuber}{2019}{10.1257/pandp.109.718}
+{\bf Vilhuber, Lars.} 2019. ``Report by the {AEA} {Data} {Editor}.'' {\em AEA
+  Papers and Proceedings}, 109:~718--29.
+  \url{https://doi.org/10.1257/pandp.109.718}.
+
+\harvarditem[Vilhuber]{Lars Vilhuber}{2024}{zenodo-docker-2023-0700}
+{\bf Vilhuber, Lars.} 2024. ``AEADataEditor/docker-aer-2023-0700: Docker image
+  for software stack used in AER-2023-0700.'' AEA Data Editor container image
+  archive v20240429, \url{https://doi.org/10.5281/zenodo.11094339}.
+
+\harvarditem[Vilhuber]{Lars Vilhuber}{2025}{E117876V6}
+{\bf Vilhuber, Lars.} 2025. ``Process data for the {AEA} Pre-publication
+  Verification Service.'' American Economic Association [publisher] V6,
+  \url{https://doi.org/10.3886/E117876V6}.
+
+\harvarditem[Vilhuber \harvardand\ Sachdev]{Lars Vilhuber \harvardand\ Takshil
+  Sachdev}{2024}{report2024data}
+{\bf Vilhuber, Lars, and Takshil Sachdev.} 2024. ``Code and Data for: Report
+  for 2024 by the {AEA} {Data} {Editor}.'' American Economic Association
+  [publisher], \url{https://doi.org/10.3886/E212781V1}.
+
+\harvarditem[Vilhuber et~al.]{Lars Vilhuber, Hyuk~Harry Son, Meredith Welch,
+  David~N. Wasser \harvardand\ Michael Darisse}{2022{\em
+  a}}{vilhuber_teaching_2022}
+{\bf Vilhuber, Lars, Hyuk~Harry Son, Meredith Welch, David~N. Wasser, and
+  Michael Darisse.} 2022{\em a}. ``Teaching for large-scale {Reproducibility}
+  {Verification}.'' {\em Journal of Statistics and Data Science Education},
+  30(3):~274--281. \url{https://doi.org/10.1080/26939169.2022.2074582}.
+
+\harvarditem[Vilhuber et~al.]{Lars Vilhuber, Marie Connolly, Miklós Koren,
+  Joan Llull \harvardand\ Peter Morrow}{2022{\em b}}{READMEv1.1.0}
+{\bf Vilhuber, Lars, Marie Connolly, Miklós Koren, Joan Llull, and Peter
+  Morrow.} 2022{\em b}. ``{A template README for social science replication
+  packages}.'' \url{https://doi.org/10.5281/zenodo.7293838}.
+
+\end{thebibliography}

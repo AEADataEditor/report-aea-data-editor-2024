@@ -1,0 +1,266 @@
+
+R version 4.2.3 (2023-03-15) -- "Shortstop Beagle"
+Copyright (C) 2023 The R Foundation for Statistical Computing
+Platform: x86_64-pc-linux-gnu (64-bit)
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+  Natural language support but running in an English locale
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+> # Tabulate statistics and make graphs for the AEA data editor report
+> # Harry Son
+> # 2/18/2021
+> 
+> # Inputs
+> #   - file.path(jiraanon,"jira.anon.RDS") 
+> #   - file.path(temp,"jira.others.RDS)
+> # Outputs
+> 
+> 
+> ### Load libraries 
+> ### Requirements: have library *here*
+> source(here::here("global-libraries.R"),echo=TRUE)
+
+> ppm.date <- "2023-11-01"
+
+> options(repos = c(CRAN = paste0("https://packagemanager.posit.co/cran/__linux__/focal/", 
++     ppm.date)))
+
+> global.libraries <- c("dplyr", "here", "tidyr", "tibble", 
++     "stringr", "readr", "openxlsx", "splitstackshape", "digest", 
++     "remotes", "rea ..." ... [TRUNCATED] 
+
+> pkgTest <- function(x) {
++     if (!require(x, character.only = TRUE)) {
++         install.packages(x, dep = TRUE)
++         if (!require(x, charact .... [TRUNCATED] 
+
+> pkgTest.github <- function(libname, source, pkgname = libname) {
++     if (!require(libname, character.only = TRUE)) {
++         if (pkgname == "")  .... [TRUNCATED] 
+
+> results <- sapply(as.list(global.libraries), pkgTest)
+Loading required package: dplyr
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+Loading required package: here
+here() starts at /home/rstudio
+Loading required package: tidyr
+Loading required package: tibble
+Loading required package: stringr
+Loading required package: readr
+Loading required package: openxlsx
+Loading required package: splitstackshape
+Loading required package: digest
+Loading required package: remotes
+Loading required package: readxl
+Loading required package: writexl
+Loading required package: ggplot2
+Loading required package: ggthemes
+Loading required package: janitor
+
+Attaching package: ‘janitor’
+
+The following objects are masked from ‘package:stats’:
+
+    chisq.test, fisher.test
+
+Loading required package: dataverse
+Loading required package: xtable
+
+> pkgTest.github("stargazer", "markwestcott34", "stargazer-booktabs")
+Loading required package: stargazer
+
+Please cite as: 
+
+ Hlavac, Marek (2015). stargazer: Well-Formatted Regression and Summary Statistics Tables.
+ R package version 5.2. http://CRAN.R-project.org/package=stargazer 
+
+[1] "OK"
+> source(here::here("programs","config.R"),echo=TRUE)
+
+> process_anon <- TRUE
+
+> download_anon <- TRUE
+
+> report.year <- 2024
+
+> firstday <- paste0(as.character(report.year - 1), 
++     "-12-01")
+
+> lastday <- paste0(as.character(report.year), "-11-30")
+
+> basepath <- here::here()
+
+> setwd(basepath)
+
+> jira.anon.partial <- file.path("data", "jira", "anon")
+
+> jiraanon <- file.path(basepath, jira.anon.partial)
+
+> manual <- file.path(basepath, "data", "manual")
+
+> jira.raw <- file.path("data", "jira", "raw")
+
+> icpsrbase <- file.path(basepath, "data", "icpsr")
+
+> icpsr.utilization.date <- "2024-12-03"
+
+> icpsr.utilization.file <- paste0("utilizationReport-", 
++     icpsr.utilization.date, ".csv")
+
+> icpsr.custom.xlsx <- "AEA-2024.csv"
+
+> zenodobase <- file.path(basepath, "data", "zenodo")
+
+> jira.anon.name <- file.path(jiraanon, "jira.anon.RDS")
+
+> jira.anon.commit <- "19ce2ab54c0cdec32b378312cf2e9cd7e379893d"
+
+> jira.anon.sha256 <- "14ad4284b7c3ae8359e9033f821faa2fa3af74e67099982977b83cb1001cda72"
+
+> jira.anon.urlbase <- paste0("https://raw.githubusercontent.com/AEADataEditor/processing-jira-process-data/", 
++     jira.anon.commit)
+
+> jira.anon.url <- file.path(jira.anon.urlbase, "data", 
++     "anon", "jira.anon.RDS")
+
+> jira.members.url <- file.path(jira.anon.urlbase, "data", 
++     "replicationlab_members.txt")
+
+> jira.members.name <- file.path(jiraanon, "replicationlab_members.txt")
+
+> scholarone <- file.path(basepath, "data", "scholarone")
+
+> scholarone.file <- "dataEditorReport_20231111-20241110.xlsx"
+
+> scholarone.name <- file.path(scholarone, scholarone.file)
+
+> scholarone.prev <- "dataEditorReport_20221111-20231110.xlsx"
+
+> scholarone.skip <- 33
+
+> scholarone.skip2 <- 45
+
+> scholarone.pskip <- 33
+
+> images <- file.path(basepath, "images")
+
+> tables <- file.path(basepath, "tables")
+
+> programs <- file.path(basepath, "programs")
+
+> temp <- file.path(basepath, "data", "temp")
+
+> latexnums.Rda <- file.path(tables, "latexnums.Rda")
+
+> latexnums.tex <- file.path(tables, "latexnums.tex")
+
+> for (dir in list(images, tables, programs, temp)) {
++     if (file.exists(dir)) {
++     }
++     else {
++         dir.create(file.path(dir))
++     }
+ .... [TRUNCATED] 
+
+> set.seed(20201201)
+
+> pkgTest("tibble")
+[1] "OK"
+
+> if (file.exists(latexnums.Rda)) {
++     print(paste0("File for export to LaTeX found: ", latexnums.Rda))
++ } else {
++     latexnums <- tibble(field  .... [TRUNCATED] 
+[1] "File for export to LaTeX found: /home/rstudio/tables/latexnums.Rda"
+
+> update_latexnums <- function(field, value) {
++     latexnums <- readRDS(latexnums.Rda)
++     if (any(latexnums$field == field)) {
++         message( .... [TRUNCATED] 
+
+> .Last <- function() {
++     sessionInfo()
++ }
+> 
+> if ( file.exists(file.path(icpsrbase,icpsr.utilization.file)) ) {
++ message(paste0("Reading from ",icpsr.utilization.file))
++ utilizationReport <- read_csv(file.path(icpsrbase,icpsr.utilization.file)) %>%
++   select(Project.ID = "Study ID",
++          Status,
++          Views,
++          Downloads  = "Download",
++          Updated.Date = "Updated Date") %>%
++   # blacklist - these are in an ambiguous state
++   mutate(exclude = (Project.ID %in% c(109644,110581,110621,110902,111003))) %>%
++   filter(exclude == FALSE) %>%
++   filter(Status %in% c("PUBLISHED","NEW VERSION IN PROGRESS","SUBMITTED") ) %>%
++   mutate(is_published = (Views >0),
++          as.of.date   = icpsr.utilization.date)
++ 
++ summary(utilizationReport)
++ 
++ # we save this filtered file
++ saveRDS(utilizationReport,file=file.path(icpsrbase,"anonUtilizationReport.Rds"))
++ write_csv(utilizationReport,file=file.path(icpsrbase,"anonUtilizationReport.csv"))
++ } else {
++    message(paste0("File not found: ",icpsr.utilization.file))
++    message(paste0("Skipping anonymization of ",icpsr.utilization.file))
++    message(paste0("Attempting to read from ",file.path(icpsrbase,"anonUtilizationReport.Rds")))
++    if ( file.exists(file.path(icpsrbase,"anonUtilizationReport.Rds")) ) {
++      utilizationReport <- readRDS(file=file.path(icpsrbase,"anonUtilizationReport.Rds"))
++      summary(utilizationReport)
++    } else {
++      stop(paste0("File not found: ", file.path(icpsrbase,"anonUtilizationReport.Rds")))
++    }
++ 
++ }
+File not found: utilizationReport-2024-12-03.csv
+Skipping anonymization of utilizationReport-2024-12-03.csv
+Attempting to read from /home/rstudio/data/icpsr/anonUtilizationReport.Rds
+   Project.ID        Status              Views           Downloads     
+ Min.   :109703   Length:5371        Min.   :    0.0   Min.   :   0.0  
+ 1st Qu.:113586   Class :character   1st Qu.:  431.5   1st Qu.:  26.0  
+ Median :116033   Mode  :character   Median :  642.0   Median :  56.0  
+ Mean   :133679                      Mean   :  861.5   Mean   : 100.7  
+ 3rd Qu.:147902                      3rd Qu.:  992.5   3rd Qu.: 112.0  
+ Max.   :212221                      Max.   :35700.0   Max.   :4823.0  
+  Updated.Date                     exclude        is_published   
+ Min.   :2019-08-20 15:21:01.25   Mode :logical   Mode :logical  
+ 1st Qu.:2019-10-12 13:10:26.85   FALSE:5371      FALSE:277      
+ Median :2019-12-06 16:24:57.53                   TRUE :5094     
+ Mean   :2021-02-08 06:29:00.23                                  
+ 3rd Qu.:2022-07-19 14:47:02.28                                  
+ Max.   :2024-12-02 16:35:54.02                                  
+  as.of.date       
+ Length:5371       
+ Class :character  
+ Mode  :character  
+                   
+                   
+                   
+> 
+> 
+> proc.time()
+   user  system elapsed 
+  1.210   0.178   1.324 
